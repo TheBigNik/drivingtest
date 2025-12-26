@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "type": "photo",
+    "title": "What does this red octagonal sign indicate?",
+    "media": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/STOP_sign.jpg/600px-STOP_sign.jpg",
+    "options": ["Yield", "Stop", "Do Not Enter", "Slow Down"],
+    "correct_answer": 1
+  },
+  {
+    "id": 2,
+    "type": "photo",
+    "title": "What does this yellow diamond-shaped sign mean?",
+    "media": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/US_road_sign_W4-1.svg/600px-US_road_sign_W4-1.svg.png",
+    "options": ["Traffic Signal Ahead", "Merge", "Pedestrian Crossing", "School Zone"],
+    "correct_answer": 1
+  },
+  {
+    "id": 3,
+    "type": "photo",
+    "title": "Identify this sign.",
+    "media": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/US_road_sign_R1-2.svg/600px-US_road_sign_R1-2.svg.png",
+    "options": ["Stop", "Yield", "No U-Turn", "One Way"],
+    "correct_answer": 1
+  },
+  {
+    "id": 4,
+    "type": "photo",
+    "title": "What does this blue sign indicate?",
+    "media": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Mutcd_d9-6.svg/600px-Mutcd_d9-6.svg.png",
+    "options": ["Rest Area", "Hospital", "Handicapped Parking", "Police Station"],
+    "correct_answer": 2
+  },
+  {
+    "id": 5,
+    "type": "photo",
+    "title": "What does this circular sign with a red border mean (common in Europe/International)?",
+    "media": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Zeichen_274-50_-_Zul%C3%A4ssige_H%C3%B6chstgeschwindigkeit%2C_StVO_2017.svg/600px-Zeichen_274-50_-_Zul%C3%A4ssige_H%C3%B6chstgeschwindigkeit%2C_StVO_2017.svg.png",
+    "options": ["Minimum Speed 50", "Maximum Speed 50", "Route 50", "Distance 50km"],
+    "correct_answer": 1
+  },
+  {
+    "id": 6,
+    "type": "photo",
+    "title": "What does this orange sign indicate?",
+    "media": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/US_road_sign_W20-1.svg/600px-US_road_sign_W20-1.svg.png",
+    "options": ["School Zone", "Construction Zone", "No Passing", "Playground"],
+    "correct_answer": 1
+  },
+  {
+    "id": 7,
+    "type": "photo",
+    "title": "What does this sign with a curved arrow mean?",
+    "media": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/US_road_sign_W1-2.svg/600px-US_road_sign_W1-2.svg.png",
+    "options": ["U-Turn Allowed", "Roundabout", "Curve to Left", "Winding Road"],
+    "correct_answer": 2
+  },
+  {
+    "id": 8,
+    "type": "photo",
+    "title": "What does this sign featuring a pedestrian indicate?",
+    "media": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/US_road_sign_W11-2.svg/600px-US_road_sign_W11-2.svg.png",
+    "options": ["School Zone", "No Pedestrians", "Pedestrian Crossing", "Playground"],
+    "correct_answer": 2
+  },
+  {
+    "id": 9,
+    "type": "photo",
+    "title": "What does this sign with a truck on a slope mean?",
+    "media": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/US_road_sign_W7-1.svg/600px-US_road_sign_W7-1.svg.png",
+    "options": ["Truck Stop", "Steep Hill Ahead", "No Trucks", "Truck Route"],
+    "correct_answer": 1
+  },
+  {
+    "id": 10,
+    "type": "photo",
+    "title": "What does this sign with two arrows pointing in opposite directions mean?",
+    "media": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/US_road_sign_W6-3.svg/600px-US_road_sign_W6-3.svg.png",
+    "options": ["Divided Highway", "One Way", "Two-Way Traffic", "Passing Lane"],
+    "correct_answer": 2
+  },
+  {
+    "id": 11,
+    "type": "text",
+    "title": "When is it legal to exceed the speed limit?",
+    "media": null,
+    "options": ["When passing another vehicle", "When you are late", "Never", "When traffic is flowing fast"],
+    "correct_answer": 2
+  },
+  {
+    "id": 12,
+    "type": "text",
+    "title": "What should you do if your brakes fail?",
+    "media": null,
+    "options": ["Shift to a lower gear and pump the brakes", "Accelerate", "Turn off the engine immediately", "Honk your horn"],
+    "correct_answer": 0
+  },
+  {
+    "id": 13,
+    "type": "text",
+    "title": "What is the 'two-second rule' used for?",
+    "media": null,
+    "options": ["Calculating stopping distance", "Measuring following distance", "Checking blind spots", "Merging onto highways"],
+    "correct_answer": 1
+  },
+  {
+    "id": 14,
+    "type": "text",
+    "title": "When parking uphill with a curb, which way should you turn your wheels?",
+    "media": null,
+    "options": ["Towards the curb", "Away from the curb", "Straight ahead", "It doesn't matter"],
+    "correct_answer": 1
+  },
+  {
+    "id": 15,
+    "type": "text",
+    "title": "What does a flashing red traffic light mean?",
+    "media": null,
+    "options": ["Slow down", "Stop completely and proceed when safe", "Yield", "Do not enter"],
+    "correct_answer": 1
+  },
+  {
+    "id": 16,
+    "type": "text",
+    "title": "Who has the right of way in a roundabout?",
+    "media": null,
+    "options": ["Vehicles entering the roundabout", "Vehicles already in the roundabout", "Larger vehicles", "Vehicles moving faster"],
+    "correct_answer": 1
+  },
+  {
+    "id": 17,
+    "type": "text",
+    "title": "What should you do when an emergency vehicle with flashing lights approaches?",
+    "media": null,
+    "options": ["Speed up to get out of the way", "Stop immediately where you are", "Pull over to the right and stop", "Continue at the same speed"],
+    "correct_answer": 2
+  },
+  {
+    "id": 18,
+    "type": "text",
+    "title": "When are you allowed to use your phone while driving?",
+    "media": null,
+    "options": ["When checking maps", "When at a red light", "Only in an emergency or hands-free", "When traffic is slow"],
+    "correct_answer": 2
+  },
+  {
+    "id": 19,
+    "type": "text",
+    "title": "What does a solid yellow line on your side of the road mean?",
+    "media": null,
+    "options": ["Passing is allowed", "No passing allowed", "Passing allowed during the day", "Emergency lane"],
+    "correct_answer": 1
+  },
+  {
+    "id": 20,
+    "type": "text",
+    "title": "What is the first thing you should do if you are involved in a minor accident?",
+    "media": null,
+    "options": ["Drive away", "Argue with the other driver", "Stop and check for injuries", "Call your insurance"],
+    "correct_answer": 2
+  },
+  {
+    "id": 21,
+    "type": "text",
+    "title": "What does a flashing yellow traffic light mean?",
+    "media": null,
+    "options": ["Stop", "Proceed with caution", "Speed up", "Turn right only"],
+    "correct_answer": 1
+  },
+  {
+    "id": 22,
+    "type": "text",
+    "title": "How far should you look ahead when driving on the highway?",
+    "media": null,
+    "options": ["5 seconds", "10-15 seconds", "1 second", "Just in front of the hood"],
+    "correct_answer": 1
+  },
+  {
+    "id": 23,
+    "type": "text",
+    "title": "When is it safe to return to your lane after passing another vehicle?",
+    "media": null,
+    "options": ["When you can see the driver", "When you can see their headlights in your rearview mirror", "Immediately after passing", "When you are 1 car length ahead"],
+    "correct_answer": 1
+  },
+  {
+    "id": 24,
+    "type": "text",
+    "title": "What is the primary cause of skidding?",
+    "media": null,
+    "options": ["Driving too fast for conditions", "Poor tire tread", "Sharp turns", "All of the above"],
+    "correct_answer": 3
+  },
+  {
+    "id": 25,
+    "type": "text",
+    "title": "What should you do if your vehicle begins to hydroplane?",
+    "media": null,
+    "options": ["Brake hard", "Accelerate", "Ease off the gas and steer straight", "Turn sharply"],
+    "correct_answer": 2
+  },
+  {
+    "id": 26,
+    "type": "text",
+    "title": "What is the legal blood alcohol concentration (BAC) limit for drivers over 21 in many places?",
+    "media": null,
+    "options": ["0.05%", "0.08%", "0.10%", "0.02%"],
+    "correct_answer": 1
+  },
+  {
+    "id": 27,
+    "type": "text",
+    "title": "When should you use your high beam headlights?",
+    "media": null,
+    "options": ["In fog", "When passing another car", "In open country with no approaching cars", "In city traffic"],
+    "correct_answer": 2
+  },
+  {
+    "id": 28,
+    "type": "text",
+    "title": "What does a broken white line indicate?",
+    "media": null,
+    "options": ["No lane changes", "Lane changes allowed", "Two-way traffic", "Edge of the road"],
+    "correct_answer": 1
+  },
+  {
+    "id": 29,
+    "type": "text",
+    "title": "At a 4-way stop, who goes first?",
+    "media": null,
+    "options": ["The person who arrived first", "The person on the left", "The largest vehicle", "The person turning right"],
+    "correct_answer": 0
+  },
+  {
+    "id": 30,
+    "type": "text",
+    "title": "What is a blind spot?",
+    "media": null,
+    "options": ["An area not visible in your mirrors", "A dark road", "A tunnel", "Tinted windows"],
+    "correct_answer": 0
+  },
+  {
+    "id": 31,
+    "type": "text",
+    "title": "When entering a freeway, you should:",
+    "media": null,
+    "options": ["Stop and wait for a gap", "Accelerate to match traffic speed", "Drive slowly on the shoulder", "Honk to alert drivers"],
+    "correct_answer": 1
+  },
+  {
+    "id": 32,
+    "type": "text",
+    "title": "What is the purpose of an acceleration lane?",
+    "media": null,
+    "options": ["To park", "To stop before entering the highway", "To speed up to highway traffic speed", "To exit the highway"],
+    "correct_answer": 2
+  },
+  {
+    "id": 33,
+    "type": "text",
+    "title": "Can you turn right on red?",
+    "media": null,
+    "options": ["Never", "Always", "Unless a sign prohibits it, after stopping", "Only on Sundays"],
+    "correct_answer": 2
+  },
+  {
+    "id": 34,
+    "type": "text",
+    "title": "What should you do if a school bus is stopped with flashing red lights?",
+    "media": null,
+    "options": ["Pass slowly", "Stop until lights stop flashing", "Honk and pass", "Stop only if you are on the same side"],
+    "correct_answer": 1
+  },
+  {
+    "id": 35,
+    "type": "text",
+    "title": "If you miss your exit on the highway, what should you do?",
+    "media": null,
+    "options": ["Reverse on the shoulder", "Make a U-turn", "Go to the next exit", "Stop and wait"],
+    "correct_answer": 2
+  },
+  {
+    "id": 36,
+    "type": "text",
+    "title": "When is the road most slippery during rain?",
+    "media": null,
+    "options": ["After it has rained for an hour", "Immediately when it starts to rain", "After the rain stops", "During a drizzle"],
+    "correct_answer": 1
+  },
+  {
+    "id": 37,
+    "type": "text",
+    "title": "What should you do if a tire blows out?",
+    "media": null,
+    "options": ["Slam on the brakes", "Hold the steering wheel firmly and ease off gas", "Turn quickly to the shoulder", "Accelerate"],
+    "correct_answer": 1
+  },
+  {
+    "id": 38,
+    "type": "text",
+    "title": "What defines 'tailgating'?",
+    "media": null,
+    "options": ["Driving with the tailgate down", "Following too closely", "Driving a truck", "Parking illegally"],
+    "correct_answer": 1
+  },
+  {
+    "id": 39,
+    "type": "text",
+    "title": "What should you do when approaching a railroad crossing with flashing lights?",
+    "media": null,
+    "options": ["Speed up to cross quickly", "Stop at least 15 feet away", "Look for trains and drive through", "Shift gears on the tracks"],
+    "correct_answer": 1
+  },
+  {
+    "id": 40,
+    "type": "text",
+    "title": "Are you allowed to change lanes in an intersection?",
+    "media": null,
+    "options": ["Yes, always", "No, it is dangerous and illegal", "Only if the light is green", "Only if turning"],
+    "correct_answer": 1
+  },
+  {
+    "id": 41,
+    "type": "video",
+    "title": "What is the main hazard in this situation (driving in rain)?",
+    "media": "https://videos.pexels.com/video-files/3831776/3831776-uhd_2560_1440_30fps.mp4",
+    "options": ["The car turning", "Reduced visibility and wet road", "The cyclist", "The traffic light"],
+    "correct_answer": 1
+  },
+  {
+    "id": 42,
+    "type": "video",
+    "title": "Observe the intersection. Who has the right of way?",
+    "media": "https://videos.pexels.com/video-files/5927702/5927702-uhd_2560_1440_30fps.mp4",
+    "options": ["The blue car", "Your car (going straight)", "The pedestrian", "The truck"],
+    "correct_answer": 1
+  },
+  {
+    "id": 43,
+    "type": "video",
+    "title": "Watch the highway traffic. When is it safe to merge?",
+    "media": "https://videos.pexels.com/video-files/2053100/2053100-hd_1920_1080_30fps.mp4",
+    "options": ["Now", "When there is a safe gap in traffic", "Stop and wait", "Speed up to 100mph"],
+    "correct_answer": 1
+  },
+  {
+    "id": 44,
+    "type": "video",
+    "title": "You are driving at night. What is the primary risk?",
+    "media": "https://videos.pexels.com/video-files/2882790/2882790-hd_1920_1080_24fps.mp4",
+    "options": ["Reduced visibility", "No Left Turn", "Sun Glare", "Overheating"],
+    "correct_answer": 0
+  },
+  {
+    "id": 45,
+    "type": "video",
+    "title": "Watch the snowy conditions. How should you adjust your driving?",
+    "media": "https://videos.pexels.com/video-files/6105389/6105389-uhd_2560_1440_25fps.mp4",
+    "options": ["Drive normally", "Increase following distance and slow down", "Use high beams", "Drive on the shoulder"],
+    "correct_answer": 1
+  },
+  {
+    "id": 46,
+    "type": "text",
+    "title": "In heavy fog, you should use:",
+    "media": null,
+    "options": ["High beams", "Low beams", "Parking lights only", "Hazard lights only"],
+    "correct_answer": 1
+  },
+  {
+    "id": 47,
+    "type": "text",
+    "title": "A green arrow pointing left means:",
+    "media": null,
+    "options": ["Yield to oncoming traffic then turn", "Turn left, you have the right of way", "Stop and wait", "Go straight"],
+    "correct_answer": 1
+  },
+  {
+    "id": 48,
+    "type": "text",
+    "title": "Which vehicle must stop at a railroad crossing?",
+    "media": null,
+    "options": ["School buses and trucks carrying hazardous materials", "Convertibles", "Motorcycles", "SUVs"],
+    "correct_answer": 0
+  },
+  {
+    "id": 49,
+    "type": "text",
+    "title": "What effect does alcohol have on your driving?",
+    "media": null,
+    "options": ["Improves reaction time", "Increases confidence but decreases coordination", "Makes you more alert", "Helps you see better at night"],
+    "correct_answer": 1
+  },
+  {
+    "id": 50,
+    "type": "text",
+    "title": "When approaching a stopped emergency vehicle on the side of the road, you must:",
+    "media": null,
+    "options": ["Stop immediately", "Move over a lane if safe or slow down", "Honk your horn", "Speed up to pass quickly"],
+    "correct_answer": 1
+  }
+]
