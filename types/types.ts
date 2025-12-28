@@ -26,3 +26,8 @@ interface ResultContainerProps {
   totalQuestions: number;
   children: React.ReactNode;
 }
+
+interface progressBarProps {
+  questions: number;
+  currentQuestion: number;
+}
